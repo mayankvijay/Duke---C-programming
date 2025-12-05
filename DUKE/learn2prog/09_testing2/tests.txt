@@ -1,0 +1,53 @@
+aaaaa bbbbb
+xxxxc jjjjj
+xxxxx bbbba
+xxxxc jjjjb
+xxx22 jjjjb
+xx22f jjb12
+xvbcr j1234
+1 s 3 g g 2
+g____ ggghh
+      ggggf
+tab00000 11111
+\n\n\n\n\n aaaaa
+123456 44444444444444444444444
+..... aaaaa
+7h7h7 ababc
+(){}[]*&^%$#@! a123456677
+abcd bbbbb
+
+aaaaa abcd
+
+aaaaab bbbbb
+
+abcdef bbbbb
+
+abcde abcde
+
+abcde edcba
+
+abcde aabcd
+
+aabcd abcde
+
+aaaab baaab
+
+ab cde fffff
+
+ab cd fffff
+
+abcde fffff
+
+abcde fffff
+
+abcde fg hi
+
+0000 11111
+
+00000 1111
+
+00000 111111
+
+12345 12340
+
+99999 00000
